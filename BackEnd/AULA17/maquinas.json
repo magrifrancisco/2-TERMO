@@ -3,7 +3,7 @@
     "id": 1,
     "nome": "Torno CNC",
     "setor": "Usinagem",
-    "status": "Operacional"
+    "status": "operacional"
   },
   {
     "id": 2,
@@ -15,6 +15,12 @@
     "id": 3,
     "nome": "Prensa 50T",
     "setor": "Estamparia",
-    "status": "Operacional"
+    "status": "operacional"
+  },
+  {
+    "id": 5,
+    "nome": "Guilhotina Hidraulica",
+    "setor": "Corte",
+    "status": "operacional"
   }
 ]
