@@ -1,7 +1,6 @@
 // CRUD READ - Sistema de consultas de maquinas 
 
 
-
 const fs = require (`node:fs`);
 const path = require("node:path");
 
