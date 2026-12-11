@@ -35,3 +35,4 @@ function atualizarStatus (id, novoStatus) {
 console.log("=== Teste exercicio 6: Atualizar status ===");
 atualizarStatus(5, "operacional"); // Atualiza a máquina ID 2
 atualizarStatus(1, "manutencao"); // Teste um ID não existente
+// 

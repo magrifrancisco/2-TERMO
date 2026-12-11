@@ -12,3 +12,4 @@ console.log("Busca ID 2:", busca1 ? busca1.nome : "Maquina nao encontrada.");
 
 const busca2 = buscarPorId(lista, 99);
 console.log("Busca ID 99:", busca2 ? busca2.nome : "Maquina nao encontrada.");
+// .

@@ -30,3 +30,4 @@ console.log("Maquinas carregadas com sucesso:", dados.length);
 module.exports = {
     carregarDados
 }
+// 

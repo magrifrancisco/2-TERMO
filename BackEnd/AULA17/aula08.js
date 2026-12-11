@@ -52,4 +52,4 @@ removerMaquina(999); // Tenta remover um ID inexistente
 // 7. splice(indice, 1): remove a máquina da lista.
 // 8. maquinaRemovida: guarda os dados da máquina excluída.
 // 9. salvarMaquinas(maquinas): grava a lista atualizada no JSON.
-// 10. return true ou return false: indica se a exclusão foi realizada ou não.
+// 10. return true ou return false: indica se a exclusão foi realizada ou não..

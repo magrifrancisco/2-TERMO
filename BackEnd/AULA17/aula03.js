@@ -18,3 +18,4 @@ function gerarRelatorioStatus (maquinas) {
 // Teste
 const lista = carregarDados();
 gerarRelatorioStatus(lista)
+// 
